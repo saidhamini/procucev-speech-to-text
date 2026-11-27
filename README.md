@@ -184,6 +184,14 @@ Use the PostgreSQL Internal Database URL for the `DATABASE_URL` variable when th
 - Add pagination and advanced filtering for transcription history.
 - Improve error handling and connection recovery for live audio streaming.
 
+## Screenshot
+<img width="1247" height="631" alt="image" src="https://github.com/user-attachments/assets/1f9b2545-1d37-41b0-b7d9-0cbe3da215b7" />
+<img width="1243" height="557" alt="image" src="https://github.com/user-attachments/assets/4e3b7b03-41e1-4ddd-8073-5280ec8b5671" />
+
+
+
+
+
 ## Author
 
 **Sai Dhamini T.Y.**
