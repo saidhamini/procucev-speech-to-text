@@ -1,0 +1,19 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+
+
+# Local databases
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+
+# Git
+.git/
